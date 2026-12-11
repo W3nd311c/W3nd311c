@@ -19,6 +19,12 @@ Sou professor, pesquisador e profissional de tecnologia. Atuo na interseção en
 - **Técnico em Eletrônica** — Escola Técnica de Brasília, 2018–2019
 - Técnico em Informática (2012) · Técnico em Refrigeração (2015)
 
+## 📜 Certificados e Certificações
+
+**20 certificados e certificações** — os mesmos do [LinkedIn](https://www.linkedin.com/in/wendellcruzeiro/details/certifications/): Engenharia de Software e Desenvolvimento (FULL-STACK, Mobile Developer, DB Developer, Programming Basics, Object-Oriented Developer, Smart Data Structures), Redes, Hardware e IoT (Cisco, Internet das Coisas, Global Network, Local Area Network, Governança Digital 4.0), Robótica e Competições (Campeonato Brasiliense de Robótica, Torneio de Física para Meninas, medalhas e Prêmio Robustez da OBR) e Educação e Desenvolvimento Pessoal.
+
+Veja a lista completa, com o título de cada certificado e o link para ver a credencial: [certificados/](certificados/)
+
 ## 💼 Experiência
 
 | Período | Instituição | Cargo |
