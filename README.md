@@ -14,7 +14,7 @@ Sou professor, pesquisador e profissional de tecnologia. Atuo na interseção en
 
 - **Mestrado em Ensino de Física** — MNPEF, Universidade de Brasília (UnB), 2018–2020
 - **Licenciatura em Física** — Universidade Católica de Brasília (UCB), 2016
-- **Engenharia de Software** — Faculdade Descomplica Digital, 2023–2026
+- **Engenharia de Software** — Faculdade Descomplica Digital, 2023–2027 (em andamento)
 - **Ciência de Dados** — XP Educação, 2022–2023
 - **Técnico em Eletrônica** — Escola Técnica de Brasília, 2018–2019
 - Técnico em Informática (2012) · Técnico em Refrigeração (2015)
